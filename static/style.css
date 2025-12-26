@@ -1,0 +1,47 @@
+body {
+    font-family: 'Verdana', sans-serif;
+    margin: 50px 25px;
+    background-color: #161a22;
+    color:#9c9fa3;
+}
+
+a {
+    color: #9c9fa3;
+}
+
+a:hover {
+    color: #d7dce3;
+}
+
+header, footer, div.page {
+    width: 760px;
+    margin: 0 auto;
+    background: #161a22;
+}
+
+footer {
+    color: #4f4f50;
+}
+
+header h1 {
+    color: #d7dbe1;
+    margin: 0;
+    font-weight: normal;
+    font-size: 42px;
+}
+
+header nav ul {
+    list-style: none;
+    margin-top: 10px;
+    padding: 0px;
+}
+
+header nav ul li {
+    display: inline;
+    margin: 0 8px 0 0;
+    padding: 0;
+}
+
+div.page {
+    background: #161a22;
+}
